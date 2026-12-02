@@ -1,0 +1,355 @@
+/* ==========================================================================
+   Marzia Rahman Portfolio — Exact Visiting Card White, Gold & Royal Navy Theme
+   ========================================================================== */
+
+:root {
+  --navy: #122541;
+  --navy-deep: #0b192e;
+  --navy-surface: #172f54;
+  --navy-card: #1b355c;
+  --navy-hairline: #284775;
+  --porcelain: #f8f6f5;
+  --porcelain-card: #ffffff;
+  --porcelain-hairline: #e4ddd4;
+  --ink-light: #f8f6f5;
+  --ink-light-muted: #c8d4e6;
+  --ink-dark: #122541;
+  --ink-dark-muted: #4b5f7e;
+  --gold-hi: #fdecbe;
+  --gold-light: #f2d396;
+  --gold: #e9bc82;
+  --gold-warm: #d9a96d;
+  --gold-dark: #926932;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Noto Sans Bengali", sans-serif;
+  background-color: var(--navy);
+  color: var(--ink-light);
+  letter-spacing: 0.01em;
+}
+
+.font-display {
+  font-family: "Fraunces", "Noto Sans Bengali", Georgia, serif;
+}
+
+/* Alternating Visiting Card Sections */
+.bg-navy {
+  background-color: var(--navy) !important;
+  color: var(--ink-light);
+}
+
+.bg-navy-surface {
+  background-color: var(--navy-surface) !important;
+  color: var(--ink-light);
+}
+
+.bg-navy-deep {
+  background-color: var(--navy-deep) !important;
+  color: var(--ink-light);
+}
+
+.bg-porcelain {
+  background-color: var(--porcelain) !important;
+  color: var(--ink-dark);
+}
+
+.bg-porcelain .text-muted {
+  color: var(--ink-dark-muted) !important;
+}
+
+.bg-navy .text-muted,
+.bg-navy-surface .text-muted,
+.bg-navy-deep .text-muted {
+  color: var(--ink-light-muted) !important;
+}
+
+.border-navy {
+  border-color: var(--navy-hairline) !important;
+}
+
+.border-porcelain {
+  border-color: var(--porcelain-hairline) !important;
+}
+
+.text-gold {
+  color: var(--gold) !important;
+}
+
+.text-gold-bright {
+  color: var(--gold-light) !important;
+}
+
+.text-gold-dark {
+  color: var(--gold-dark) !important;
+}
+
+.navbar-brand {
+  color: var(--ink-light) !important;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.hero-brand-name {
+  font-size: clamp(2.8rem, 6vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--ink-light);
+}
+
+/* Visiting Card Diagonal Gold Corner Accent */
+.hero-navy-card {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 20% 20%, #193660 0%, var(--navy) 65%);
+}
+
+.hero-navy-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 220px;
+  border-bottom: 1.5px solid rgba(233, 188, 130, 0.35);
+  transform: rotate(-45deg) translate(-35%, -80%);
+  pointer-events: none;
+}
+
+/* Visiting Card Gold Diamond Rule */
+.gold-diamond-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gold-diamond-rule .rule-line {
+  width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold));
+}
+
+.gold-diamond-rule .rule-line.right {
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+
+.gold-diamond-rule .rule-diamond {
+  width: 8px;
+  height: 8px;
+  background-color: var(--gold);
+  transform: rotate(45deg);
+}
+
+.nav-link {
+  color: var(--ink-light-muted);
+  transition: color 160ms ease;
+}
+
+.nav-link:hover {
+  color: var(--gold-hi);
+}
+
+/* Form Controls on Navy */
+.form-control,
+.form-select {
+  background-color: var(--navy-deep);
+  border-color: var(--navy-hairline);
+  color: var(--ink-light);
+}
+
+.form-control::placeholder {
+  color: #849bbf;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--navy-deep);
+  border-color: var(--gold);
+  color: var(--ink-light);
+  box-shadow: 0 0 0 0.2rem rgba(233, 188, 130, 0.22);
+}
+
+/* Satin Champagne Gold & Navy Buttons */
+.btn-gold {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy-deep);
+  font-weight: 700;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.btn-gold:hover,
+.btn-gold:focus-visible {
+  background-color: var(--gold-light);
+  border-color: var(--gold-light);
+  color: var(--navy-deep);
+  transform: translateY(-2px);
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(217, 169, 109, 0.55);
+  color: var(--ink-light);
+  background-color: var(--navy-card);
+  font-weight: 500;
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.btn-outline-gold:hover {
+  border-color: var(--gold-hi);
+  background-color: #214070;
+  color: var(--gold-hi);
+  transform: translateY(-2px);
+}
+
+/* Cards */
+.navy-card {
+  background: var(--navy-card);
+  border: 1px solid var(--navy-hairline);
+  border-radius: 1rem;
+  color: var(--ink-light);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 220ms ease,
+              box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.navy-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(233, 188, 130, 0.55);
+  box-shadow: 0 18px 36px -18px rgba(233, 188, 130, 0.28);
+}
+
+.porcelain-card {
+  background: var(--porcelain-card);
+  border: 1px solid var(--porcelain-hairline);
+  border-radius: 1rem;
+  color: var(--ink-dark);
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 220ms ease,
+              box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.porcelain-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(217, 169, 109, 0.75);
+  box-shadow: 0 20px 40px -20px rgba(18, 37, 65, 0.18);
+}
+
+/* Admin Nav Pills Active Gold */
+.admin-pill.active {
+  background-color: var(--gold) !important;
+  color: var(--navy-deep) !important;
+  font-weight: 700;
+  border-color: var(--gold) !important;
+}
+
+/* 3D "MR" Visiting Card Monogram Intro Preloader */
+#preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: radial-gradient(circle at center, #173157 0%, #0d1e37 72%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 650ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#preloader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.03);
+  pointer-events: none;
+}
+
+.mr-3d-stage {
+  perspective: 1500px;
+}
+
+.mr-3d-emblem {
+  transform-style: preserve-3d;
+  border-radius: 18px;
+  box-shadow: 0 32px 84px -16px rgba(233, 188, 130, 0.42);
+  animation: mr3dEnter 1550ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mr-shine-sweep {
+  position: absolute;
+  inset: 0;
+  width: 66%;
+  transform: translateX(-145%) skewX(-22deg);
+  background: linear-gradient(90deg, transparent, rgba(253, 236, 190, 0.4), transparent);
+  pointer-events: none;
+  animation: mrShinePass 1200ms cubic-bezier(0.22, 1, 0.36, 1) 720ms forwards;
+}
+
+.mr-progress-track {
+  width: 204px;
+  height: 2px;
+  background: var(--navy-hairline);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 22px auto 0;
+}
+
+.mr-progress-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #b1884e, #e9bc82, #fdecbe);
+  transform-origin: left;
+  animation: mrProgress 2350ms cubic-bezier(0.22, 1, 0.36, 1) 150ms forwards;
+}
+
+@keyframes mr3dEnter {
+  0% {
+    opacity: 0;
+    transform: rotateX(30deg) rotateY(-42deg) rotateZ(-4deg) scale(0.7) translateY(22px);
+  }
+  62% {
+    opacity: 1;
+    transform: rotateX(-4deg) rotateY(8deg) rotateZ(1deg) scale(1.04) translateY(-4px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1) translateY(0);
+  }
+}
+
+@keyframes mrShinePass {
+  0% {
+    opacity: 0;
+    transform: translateX(-145%) skewX(-22deg);
+  }
+  35% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(185%) skewX(-22deg);
+  }
+}
+
+@keyframes mrProgress {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+/* Subtle Scroll Fade-In */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
